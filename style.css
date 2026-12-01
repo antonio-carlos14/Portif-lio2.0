@@ -17,6 +17,53 @@
   50% { transform: translateY(-10px); }
 }
 
+.hero-title-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #0d0e12;
+  border: 1.5px solid #f5c518;
+  border-radius: 6px;
+  padding: 6px 14px;
+  box-shadow: 0 0 12px rgba(245, 197, 24, 0.25);
+  max-width: 260px;
+}
+
+.badge marquee {
+  color: #f5c518;
+  font-weight: 800;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px rgba(245, 197, 24, 0.5);
+  width: 180px;
+}
+
+.batarang-icon {
+  width: 32px;
+  height: 14px;
+  fill: #f5c518;
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 4px rgba(245, 197, 24, 0.6));
+}
+
+.hero-title-group h1 {
+  margin: 0;
+  font-size: 2.8rem;
+  font-weight: 900;
+  letter-spacing: 3px;
+  color: #f4f4f6;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 0px #0d0e12, 0 0 15px rgba(245, 197, 24, 0.15);
+}
+
 /* Variáveis globais de cor do tema (amarelo do Batman e seu brilho) */
 :root {
   --bat-yellow: #e5b82b;
